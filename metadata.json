@@ -1,0 +1,7 @@
+{
+  "name": "NavBoard Pro",
+  "description": "A comprehensive navigation dashboard with widgets, tool directory, and AI search capabilities.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
